@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Helvetica Neue',Arial, sans-serif;
+    background-color: black;
+    color: white;
+    line-height: 1.6;
+
+}
+
+.clear-btn:hover{
+    background: #b8070f;
+}
+
+.clear-btn.show{
+display: inline-block;
+}
+
+
+.carousel{
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    gap: 15px;
+    padding: 20px 0;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+
+}
+
+.carousel::-webkit-scrollbar{
+    display: none;
+}

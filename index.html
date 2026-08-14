@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie-Flix</title>
+    <link href="./output.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div
+      class="header bg-[linear-gradient(90deg,rgba(0,0,0,0.8)_0%,rgba(0,0,0,0.4)_100%)] p-[20px] sticky top-0 z-[100] backdrop-blur-[10px]"
+    >
+      <div class="logo text-[2.5rem] font-bold text-[#e50914] mb-[20px]">
+        EaZy Movies
+      </div>
+      <div class="search-container flex gap-[15px] flex-wrap items-center">
+        <div class="search-box flex-1 min-w-[300px] max-w-[500px] relative">
+          <input
+            type="text"
+            class="search-input w-full py-[12px] px-[20px] border-2 border-[#333] rounded-[25px] bg-[rgba(0,0,0,0.8)] text-white text-base outline-none transition-all duration-300 ease-in-out focus:border-red-600 focus:bg-black"
+            placeholder="Search for movies..."
+            id="searchInput"
+          />
+        </div>
+        <div class="filters flex gap-[10px] flex-wrap">
+          <select id="genreFilter">
+            <option value="">Genre</option>
+          </select>
+          <select id="yearFilter">
+            <option value="">All years</option>
+          </select>
+          <select
+            class="py-[8px] px-[15px] border border-[#333] rounded-[20px] bg-[rgba(0,0,0,0.8)] text-white text-[14px] outline-none cursor-pointer"
+            id="genreFilter focus:border-[#e50914] transition-colors duration-200 "
+          >
+            <option value="">Sort By</option>
+            <option value="popularity.desc">Most Popular</option>
+            <option value="">Highest Rated</option>
+            <option value="">Latest Release</option>
+            <option value="">A-Z</option>
+          </select>
+        </div>
+        <button
+          class="clear-btn hidden py-[8px] px-[20px] bg-[#e50914] text-white border-none rounded-[20px] cursor-pointer text-[14px] transition-colors duration-300 ease-in-out"
+          id="clearBtn"
+        >
+          Clear All
+        </button>
+      </div>
+    </div>
+
+    <div class="main-content p-[20px] max-w-[1400px] mx-auto">
+      <div id="trendingSection">
+        <div class="section-title text-[1.8em] mb-[20px] text-white font-semibold">🔥Trending Now</div>
+        <div class="carousel-container relative mb-[50px]">
+          <button class="carousel-btn prev" id="trendingPrev">&lt;</button>
+          <div class="carousel" id="trendingCarousel">
+            <div class="loading">Loading trending movies...</div>
+            <button class="carousel-btn next" id="trendingNext">&gt;</button>
+          </div>
+        </div>
+
+        <div class="section-title" id="randomSectionTitle">
+          🎬Discover Movies
+        </div>
+        <div class="movies-grid" id="moviesGrid">
+          <div class="loading">Loading Movies...</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
