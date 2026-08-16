@@ -24,20 +24,20 @@
         </div>
         <div class="filters flex gap-[10px] flex-wrap">
           <select id="genreFilter">
-            <option value="">Genre</option>
+            <option value="">All Genre</option>
           </select>
           <select id="yearFilter">
             <option value="">All years</option>
           </select>
           <select
             class="py-[8px] px-[15px] border border-[#333] rounded-[20px] bg-[rgba(0,0,0,0.8)] text-white text-[14px] outline-none cursor-pointer"
-            id="genreFilter focus:border-[#e50914] transition-colors duration-200 "
+            id="sortFilter focus:border-[#e50914] transition-colors duration-200 "
           >
             <option value="">Sort By</option>
             <option value="popularity.desc">Most Popular</option>
-            <option value="">Highest Rated</option>
-            <option value="">Latest Release</option>
-            <option value="">A-Z</option>
+            <option value="vote_average.desc">Highest Rated</option>
+            <option value="release_date.desc">Latest Release</option>
+            <option value="title.asc">A-Z</option>
           </select>
         </div>
         <button
@@ -51,11 +51,16 @@
 
     <div class="main-content p-[20px] max-w-[1400px] mx-auto">
       <div id="trendingSection">
-        <div class="section-title text-[1.8em] mb-[20px] text-white font-semibold">🔥Trending Now</div>
+        <div
+          class="section-title text-[1.8em] mb-[20px] text-white font-semibold"
+        >
+          🔥Trending Now
+        </div>
         <div class="carousel-container relative mb-[50px]">
           <button class="carousel-btn prev" id="trendingPrev">&lt;</button>
           <div class="carousel" id="trendingCarousel">
             <div class="loading">Loading trending movies...</div>
+             </div>
             <button class="carousel-btn next" id="trendingNext">&gt;</button>
           </div>
         </div>
